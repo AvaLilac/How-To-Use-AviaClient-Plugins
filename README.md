@@ -60,7 +60,7 @@ Your plugin should:
 
 # Recommended Plugin Template
 
-```
+```js
 (function () {
   if (window.__MY_PLUGIN_LOADED__) return;
   window.__MY_PLUGIN_LOADED__ = true;
